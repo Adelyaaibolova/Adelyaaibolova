@@ -3,16 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://adelyaaibolova.github.io"><img src="https://img.shields.io/badge/Portfolio-E85A45?style=for-the-badge&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/adelya-aibolova"><img src="https://img.shields.io/badge/LinkedIn-141110?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:adelya.aibolova@outlook.com"><img src="https://img.shields.io/badge/Email-C13E2B?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://adelyaaibolova.github.io"><img src="https://img.shields.io/badge/Portfolio-B3263A?style=for-the-badge&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/adelya-aibolova"><img src="https://img.shields.io/badge/LinkedIn-13213D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:adelya.aibolova@outlook.com"><img src="https://img.shields.io/badge/Email-5B6478?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/1%2C800-LLM_outputs_evaluated-E85A45?style=flat-square&labelColor=141110" alt="1,800 LLM outputs evaluated">
-  <img src="https://img.shields.io/badge/74%2C580-XML_entries_→_HTML_in_~80_s-E85A45?style=flat-square&labelColor=141110" alt="74,580 XML entries to HTML in about 80 seconds">
-  <img src="https://img.shields.io/badge/2.2M-token_corpus_built-E85A45?style=flat-square&labelColor=141110" alt="2.2M-token corpus built">
-  <img src="https://img.shields.io/badge/320_h-research_internships-E85A45?style=flat-square&labelColor=141110" alt="320 hours of research internships">
+  <img src="https://img.shields.io/badge/1%2C800-LLM_outputs_evaluated-B3263A?style=flat-square&labelColor=13213D" alt="1,800 LLM outputs evaluated">
+  <img src="https://img.shields.io/badge/74%2C580-XML_entries_→_HTML_in_~80_s-B3263A?style=flat-square&labelColor=13213D" alt="74,580 XML entries to HTML in about 80 seconds">
+  <img src="https://img.shields.io/badge/2.2M-token_corpus_built-B3263A?style=flat-square&labelColor=13213D" alt="2.2M-token corpus built">
+  <img src="https://img.shields.io/badge/320_h-research_internships-B3263A?style=flat-square&labelColor=13213D" alt="320 hours of research internships">
 </p>
 
 <p align="center">
