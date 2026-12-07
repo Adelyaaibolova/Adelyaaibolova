@@ -107,4 +107,4 @@ A multilingual terminology database normalised to 3NF, and a browser game that t
 
 [Natural Language Processing with Real-World Projects](https://coursera.org/verify/specialization/T4HQ0LOPZM2W) (Packt · Coursera) · Python for Everybody (University of Michigan) · Machine Learning Specialization (DeepLearning.AI · Stanford, in progress)
 
-<p align="center"><sub>the frog says hi · <a href="https://adelyaaibolova.github.io">come play the Lexicon maze on my portfolio</a></sub></p>
+<p align="center"><sub>the frog says hi · <a href="https://adelyaaibolova.github.io">come play Word snake on my portfolio</a></sub></p>
